@@ -1,0 +1,8 @@
+{
+  "test_rmse": 0.8801715853137382,
+  "best_rank": 25,
+  "best_regParam": 0.1,
+  "best_maxIter": 10,
+  "n_train_ratings": 80578,
+  "n_test_ratings": 20258
+}

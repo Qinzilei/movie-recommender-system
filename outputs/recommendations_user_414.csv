@@ -1,0 +1,16 @@
+movieId,predicted_rating,title,genres
+5416,4.896249294281006,Cherish (2002),Comedy|Drama|Thriller
+5328,4.896249294281006,Rain (2001),Drama|Romance
+3030,4.893757343292236,Yojimbo (1961),Action|Adventure
+6442,4.873147487640381,Belle époque (1992),Comedy|Romance
+720,4.849315166473389,Wallace & Gromit: The Best of Aardman Animation (1996),Adventure|Animation|Comedy
+177593,4.84190559387207,"Three Billboards Outside Ebbing, Missouri (2017)",Crime|Drama
+4117,4.776625633239746,Hope and Glory (1987),Drama
+6159,4.768159866333008,All the Real Girls (2003),Drama|Romance
+170705,4.754375457763672,Band of Brothers (2001),Action|Drama|War
+6666,4.735836029052734,"Discreet Charm of the Bourgeoisie, The (Charme discret de la bourgeoisie, Le) (1972)",Comedy|Drama|Fantasy
+171495,4.733913421630859,Cosmos,(no genres listed)
+3836,4.67814826965332,Kelly's Heroes (1970),Action|Comedy|War
+96004,4.673344612121582,Dragon Ball Z: The History of Trunks (Doragon bôru Z: Zetsubô e no hankô!! Nokosareta chô senshi - Gohan to Torankusu) (1993),Action|Adventure|Animation
+3379,4.673344612121582,On the Beach (1959),Drama
+1732,4.659435272216797,"Big Lebowski, The (1998)",Comedy|Crime
