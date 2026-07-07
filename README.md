@@ -9,6 +9,16 @@ An end-to-end movie recommendation pipeline built on the **MovieLens ml-latest-s
 
 ---
 
+## Example: Recommendations for a User
+
+Given the movies **user 59** rated 5 stars (top row), the trained ALS model recommends the unseen movies it predicts they'll rate highest (bottom row) — the model picks up on a taste for dark, serious classic cinema and surfaces arthouse titles like *8½*, *Midnight Cowboy*, and *Jules and Jim*.
+
+![Recommendation Showcase](outputs/recommendation_showcase.png)
+
+> Regenerate for any user with `TMDB_API_KEY=... python scripts/generate_showcase.py --user <id>`. Recommendations are computed directly from the saved ALS factor matrices (`user_vector · item_vector`); posters come from [TMDB](https://www.themoviedb.org/).
+
+---
+
 ## Data Source
 
 | Dataset | Source | Size | License |
